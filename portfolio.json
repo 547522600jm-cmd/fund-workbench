@@ -1,0 +1,41 @@
+{
+  "说明": "基金持仓组合持久化文件。用户发送【更新持仓】并粘贴新持仓清单后，立即整体覆盖 holdings 数组，并更新 last_updated。",
+  "last_updated": "2026-07-30",
+  "data_note": "用户提供的部分「持有收益率」与 份额×成本 口径不一致，已以金额口径（成本额=份额×成本单价，收益额为用户提供值）重算收益率。合计市值 2356.86 与用户截图总资产 2356.92 吻合。",
+  "summary": {
+    "total_cost": 2547.2,
+    "total_value": 2356.86,
+    "total_pnl": -190.34,
+    "total_return_pct": -7.47,
+    "equity_cost": 1047.26,
+    "equity_value": 856.55,
+    "equity_pnl": -190.71,
+    "equity_return_pct": -18.21,
+    "bond_cost": 1500.0,
+    "bond_value": 1500.31,
+    "bond_return_pct": 0.02,
+    "equity_weight_pct": 36.34,
+    "bond_weight_pct": 63.66
+  },
+  "holdings": [
+    {"code":"019305","name":"摩根标普500指数(QDII)C","shares":66.44,"cost":1.6556,"cost_amount":110.0,"pnl":-2.75,"value":107.25,"return_pct":-2.5,"track":"海外宽基","sub_track":"美股标普500","type":"指数(QDII)","buy_date":null},
+    {"code":"016708","name":"华夏有色金属ETF联接C","shares":93.99,"cost":2.0183,"cost_amount":189.7,"pnl":-35.12,"value":154.58,"return_pct":-18.51,"track":"周期资源","sub_track":"有色金属","type":"指数(联接)","buy_date":null},
+    {"code":"008888","name":"华夏国证半导体芯片ETF联接C","shares":35.69,"cost":2.3654,"cost_amount":84.42,"pnl":-18.16,"value":66.26,"return_pct":-21.51,"track":"科技硬件","sub_track":"半导体芯片","type":"指数(联接)","buy_date":null},
+    {"code":"017745","name":"嘉实绿色主题股票C","shares":29.15,"cost":2.7225,"cost_amount":79.36,"pnl":-20.13,"value":59.23,"return_pct":-25.37,"track":"新能源环保","sub_track":"绿色主题","type":"主动股票","buy_date":null},
+    {"code":"020018","name":"国泰金鹿混合","shares":12.19,"cost":4.5783,"cost_amount":55.81,"pnl":-13.92,"value":41.89,"return_pct":-24.94,"track":"主动成长","sub_track":"灵活配置","type":"主动混合","buy_date":null},
+    {"code":"017654","name":"创金合信全球芯片产业股票(QDII)C","shares":37.36,"cost":2.4089,"cost_amount":90.0,"pnl":-17.34,"value":72.66,"return_pct":-19.27,"track":"科技硬件","sub_track":"全球芯片","type":"主动股票(QDII)","buy_date":null},
+    {"code":"006479","name":"广发纳斯达克100ETF联接(QDII)C","shares":12.32,"cost":8.1501,"cost_amount":100.41,"pnl":-9.03,"value":91.38,"return_pct":-8.99,"track":"海外宽基","sub_track":"纳斯达克100","type":"指数(QDII)","buy_date":null},
+    {"code":"021528","name":"财通成长优选混合C","shares":19.09,"cost":4.5605,"cost_amount":87.06,"pnl":-20.45,"value":66.61,"return_pct":-23.49,"track":"主动成长","sub_track":"成长风格","type":"主动混合","buy_date":null},
+    {"code":"501205","name":"鹏华创新未来混合(LOF)C","shares":84.51,"cost":0.9452,"cost_amount":79.88,"pnl":-21.33,"value":58.55,"return_pct":-26.7,"track":"主动成长","sub_track":"创新主题","type":"混合LOF","buy_date":null},
+    {"code":"015528","name":"弘毅远方汽车产业升级混合C","shares":43.0,"cost":1.8605,"cost_amount":80.0,"pnl":-18.16,"value":61.84,"return_pct":-22.7,"track":"高端制造","sub_track":"汽车产业链","type":"主动混合","buy_date":null},
+    {"code":"013841","name":"银华集成电路混合C","shares":26.45,"cost":3.4261,"cost_amount":90.62,"pnl":-14.32,"value":76.3,"return_pct":-15.8,"track":"科技硬件","sub_track":"集成电路","type":"主动混合","buy_date":null},
+    {"code":"006185","name":"格林泓鑫纯债债券C","shares":914.58,"cost":1.0934,"cost_amount":1000.0,"pnl":0.37,"value":1000.37,"return_pct":0.04,"track":"固收","sub_track":"纯债","type":"债券","buy_date":null},
+    {"code":"006184","name":"格林泓鑫纯债债券A","shares":458.72,"cost":1.09,"cost_amount":500.0,"pnl":0.0,"value":500.0,"return_pct":0.0,"track":"固收","sub_track":"纯债","type":"债券","buy_date":null}
+  ],
+  "holdings_schema": {
+    "code": "基金代码", "name": "基金名称", "shares": "持仓份额", "cost": "成本单价(元/份)",
+    "cost_amount": "成本金额", "pnl": "持仓收益(元)", "value": "当前市值", "return_pct": "持有收益率%",
+    "buy_date": "买入日期 YYYY-MM-DD（用户未提供，待补充）"
+  },
+  "pending_info": ["各基金买入日期未提供，无法计算持有时长与年化收益"]
+}

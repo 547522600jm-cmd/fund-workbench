@@ -1,0 +1,7 @@
+# 静态资源长缓存；API 接口永不缓存（确保净值/资讯实时）
+/api/*
+  Cache-Control: no-store
+
+# 站点根与静态文件
+/*
+  Cache-Control: public, max-age=300
